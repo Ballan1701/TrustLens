@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+.npm-cache/
+**/.npm-cache/
+
+.env
+.env.*
+!.env.example
+
+frontend/dist/
+backend/data/*.db
+backend/data/*.db-*
+backend/evidence/uploads/
+backend/evidence/screenshots/
